@@ -7,3 +7,5 @@ router.register(r'', AnalyticsViewSet, basename='analytics')
 
 urlpatterns = router.urls
 
+
+

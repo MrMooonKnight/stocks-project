@@ -46,3 +46,5 @@ class AssetPriceHistoryAdmin(admin.ModelAdmin):
     search_fields = ['asset__symbol']
     date_hierarchy = 'date'
 
+
+

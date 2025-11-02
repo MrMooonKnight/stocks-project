@@ -271,3 +271,5 @@ class CGTCalculator:
         # Return highest rate if no match (shouldn't happen)
         return max(rates.values())
 
+
+

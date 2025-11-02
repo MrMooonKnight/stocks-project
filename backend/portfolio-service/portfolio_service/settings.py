@@ -128,3 +128,5 @@ CELERY_RESULT_BACKEND = os.getenv('CELERY_RESULT_BACKEND', 'redis://localhost:63
 # Risk-free rate (Pakistan MTB yield) - should be updated via data ingestion
 RISK_FREE_RATE = float(os.getenv('RISK_FREE_RATE', '0.16'))  # Default 16% annual
 
+
+

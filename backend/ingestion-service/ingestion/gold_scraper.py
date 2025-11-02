@@ -154,3 +154,5 @@ class GoldPriceScraper:
                 pass
         return 0.0
 
+
+

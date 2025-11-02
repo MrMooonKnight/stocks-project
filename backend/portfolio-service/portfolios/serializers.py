@@ -64,3 +64,5 @@ class AssetPriceHistorySerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ['price_id', 'created_at']
 
+
+

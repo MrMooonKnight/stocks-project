@@ -172,3 +172,5 @@ Update `GOLD_API_KEY` in `backend/ingestion-service/.env` with your RapidAPI key
 - Set up production environment variables
 - Configure monitoring and logging
 
+
+

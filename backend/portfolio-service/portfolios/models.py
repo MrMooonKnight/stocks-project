@@ -133,3 +133,5 @@ class AssetPriceHistory(models.Model):
     def __str__(self):
         return f"{self.asset.symbol} - {self.date} - Close: {self.close}"
 
+
+
